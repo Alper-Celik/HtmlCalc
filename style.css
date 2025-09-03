@@ -1,0 +1,60 @@
+/*
+ * SPDX-FileCopyrightText: 2025 Alper Çelik <alper@alper-celik.dev>
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+:root {
+  --numpad-gap: 20px;
+  --numpad-font-size: min(13vw, 13vh);
+}
+
+body {
+  margin: 0;
+}
+
+.resultArea {
+  display: flex;
+  flex-direction: column;
+  margin: var(--numpad-gap);
+}
+#CalcInput {
+  font-size: 50pt;
+}
+
+#CalcResultContainer {
+  font-size: 25pt;
+  color: gray;
+  margin: 0;
+  margin-top: 10px;
+  align-self: flex-end;
+}
+
+.inputPad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  column-gap: var(--numpad-gap);
+  row-gap: var(--numpad-gap);
+  grid-auto-rows: 15vh;
+  margin: var(--numpad-gap);
+}
+
+.inputPad button {
+  font-size: var(--numpad-font-size);
+}
+
+#equals {
+  grid-row: 4/6;
+}
+
+.numpad {
+  display: grid;
+  grid-template-columns: subgrid;
+  grid-template-rows: subgrid;
+  grid-column: 1 / 4;
+  grid-row: 2 / 6;
+}
+
+.zeroBTN {
+  grid-column: 1/3;
+}
