@@ -5,7 +5,7 @@
  */
 
 :root {
-  --numpad-gap: 20px;
+  --numpad-gap: 1.5vh;
   --numpad-font-size: min(13vw, 13vh);
 }
 
@@ -35,8 +35,8 @@ body {
   grid-template-columns: repeat(4, 1fr);
   column-gap: var(--numpad-gap);
   row-gap: var(--numpad-gap);
-  grid-auto-rows: 15vh;
   margin: var(--numpad-gap);
+  grid-auto-rows: 15vh;
 }
 
 .inputPad button {
